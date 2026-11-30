@@ -36,16 +36,16 @@ if __name__=='__main__':
 
 def second_largest(arr):
 
-  largest_element=arr[0]
-  second_largest=arr[0]
+ 	 largest_element=arr[0]
+  	second_largest=arr[0]
 
-  for i in range(1, len(arr)):
-    if arr[i] > largest_element:
-          largest_element=arr[i]
-  for j in range (1, len(arr)):
-    if arr[j] > second_largest and arr[j] != largest_element:
-      second_largest=arr[j]
-  return second_largest     
+ 	 	for i in range(1, len(arr)):
+    		if arr[i] > largest_element:
+         	 largest_element=arr[i]
+ 	 	for j in range (1, len(arr)):
+    		if arr[j] > second_largest and arr[j] != largest_element:
+    		  second_largest=arr[j]
+ 		 return second_largest     
      
 
 if __name__=='__main__':
