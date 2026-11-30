@@ -1,7 +1,8 @@
-1. reverse an array!!
+## 1. reverse an array!!
+
 
 def rev_array(arr):
-  n=len(arr)
+n=len(arr)
 
 	  for i in range(n // 2):
 	    temp=arr[i]
@@ -9,12 +10,12 @@ def rev_array(arr):
 	    arr[n-i-1]=temp
 	  return arr  
   
-	if __name__=='__main__':
+  if __name__=='__main__':
 	  arr=[1,2,3,4,5,6]
 	  print(" ".join(map(str, rev_array(arr))))
 
 ----
-2.  find the largest element in an array
+## 2.  find the largest element in an array
 
 def largest_element(arr): 
 		largest_element=[0]
@@ -24,14 +25,14 @@ def largest_element(arr):
 		 largest_element=arr[i] 
 	 return largest_element
 	 
-	if __name__=='__main__':
-	 arr=[2,45,67,89,5,4,33,91]
+if __name__=='__main__':
+	arr=[2,45,67,89,5,4,33,91]
 	print(largest_element(arr))
 
 
 
 
-3.  find the Second_largest element
+## 3.  find the Second_largest element
 
 def second_largest(arr):
 
@@ -47,13 +48,13 @@ def second_largest(arr):
   return second_largest     
      
 
-	if __name__=='__main__':
-		  arr=[1,2,3,4,5,6]
-		  print(second_largest(arr))
+if __name__=='__main__':
+	arr=[1,2,3,4,5,6]
+	print(second_largest(arr))
 
 
 ---
-4. check if the array is sorted 
+## 4. check if the array is sorted 
 
 def sorted_array(arr):
     
@@ -70,7 +71,8 @@ def sorted_array(arr):
 	  print(sorted_array(arr))
 
 ---
-5.  Remove the duplicates from the sorted array
+
+## 5.  Remove the duplicates from the sorted array
 
 
 def removeDuplicates(arr):
@@ -89,7 +91,7 @@ def removeDuplicates(arr):
 
 
 ----
-6. TWO_SUM
+## 6. TWO_SUM
 
 def twoSum(arr,target):
   n=len(arr)
@@ -106,7 +108,7 @@ def twoSum(arr,target):
     print(twoSum(arr,target))
 
 ---
-7.  check if the string is palindrome
+## 7.  check if the string is palindrome
 
 def isPalindrome(s):
 	left=0
