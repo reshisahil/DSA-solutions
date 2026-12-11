@@ -110,27 +110,27 @@ def twoSum(arr,target):
 ---
 ## 7.  check if the string is palindrome
 
-def isPalindrome(s):
-	left=0
-  right= len(s)-1
+	def isPalindrome(s):
+		left=0
+  		right= len(s)-1
 
-	  while left < right :
-    if s[left] != s[right]:
-      return False
-    left += 1
-    right -=1
-	  return True
+		  while left < right :
+    	if s[left] != s[right]:
+     		return False
+    	left += 1
+   		 right -=1
+	 	 return True
 
-	 s="LEVEL"
-	print(isPalindrome(s))
+		 s="LEVEL"
+		print(isPalindrome(s))
 	
 					OR
 
-	def isPalindrome(s):
-    return s == s[::-1]
+		def isPalindrome(s):
+    	return s == s[::-1]
     
-	s = "level"
-	print(isPalindrome(s))
+		s = "level"
+		print(isPalindrome(s))
 
 	```
 ## 8. MAX & MIN 
