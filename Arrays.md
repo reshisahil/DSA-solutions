@@ -132,6 +132,54 @@ def isPalindrome(s):
 	s = "level"
 	print(isPalindrome(s))
 
+	```
+## 8. MAX & MIN 
+
+	def min_max(arr):
+  		minimum=arr[0]
+ 	 	maximum=arr[0]
+
+
+  		for i in range(1, len(arr)):
+   			 if arr[i] > maximum:
+     		 maximum = arr[i]
+
+  		for j in range(1, len(arr)):
+   			 if arr[j] < minimum:
+    	 	 minimum=arr[j]
+  		return minimum, maximum
+
+
+arr=[32,45,66,67,7,34,65,977]
+print(min_max(arr))
+
+	```
+## 9. find the 3rd largest number
+
+	def third_largest(arr):
+  
+   	 largest_element=arr[0]
+   	 second_largest=arr[0]
+   	 third_largest=arr[0]
+
+   	 for i in range(1, len(arr)):
+      if arr[i] > largest_element:
+        largest_element=arr[i]
+
+   	 for j in range(1, len(arr)):
+      if arr[j] > second_largest and arr[j] != largest_element:
+        second_largest=arr[j]
+
+   	 for k in range(1, len(arr)):
+      if arr[k] > third_largest and arr[k] != second_largest and arr[k] != largest_element:
+        third_largest=arr[k]
+   	 return third_largest  
+if __name__=='__main__':
+  arr=[2,43,42,12,9]
+  print(third_largest(arr))
+
+    
+
 
 ---
 8.  
