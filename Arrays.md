@@ -182,4 +182,31 @@ if __name__=='__main__':
 
 
 ---
-8.  
+## 11.  Move all zeroes to end 
+
+		 def zeroes(arr):
+  		j=0
+	   		 for i in range(len(arr)):
+	        	if arr[i] !=0:
+	           	 arr[j],arr[i]=arr[i],arr[j]
+	            	j+=1
+	   		 return arr
+
+		arr=[2,0,4,0,5,6,7,8]
+		print(zeroes(arr))
+
+
+---
+## 12.  Rotate elements by k
+
+		def element(arr, k):
+   		n = len(arr)
+   		result = [0] * n
+
+ 		   for i in range(n):
+           		new_index = (i + k) % n
+        		result[new_index]=arr[i]       
+    		return result
+
+		arr=[3,4,5,6]
+		print(element(arr,2))  
